@@ -5,7 +5,7 @@
 <br/>
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkata-sai-akhil-dondapati-55a318284/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-0D9488?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Akhilj-ai/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-0D9488?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-vert-nine-akhil08.vercel.app/)
 [![Projects](https://img.shields.io/badge/Projects-Below-4F46E5?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
  
 </div>
@@ -165,7 +165,7 @@ flowchart LR
 I'm looking for an entry-level role where I can build and ship AI products.
  
 [![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkata-sai-akhil-dondapati-55a318284/)
-[![Portfolio](https://img.shields.io/badge/SEE_MY_PORTFOLIO-0D9488?style=for-the-badge&logo=vercel&logoColor=white)]([https://portfolio-kc7ll0bdz-akhilnop.vercel.app/](https://portfolio-vert-nine-akhil08.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/SEE_MY_PORTFOLIO-0D9488?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-vert-nine-akhil08.vercel.app/)
  
 </div>
  
